@@ -1,0 +1,2 @@
+# Byte-exact storage: designer, resx and project files must not be renormalised
+* -text

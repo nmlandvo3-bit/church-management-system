@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>ChurchManagementSystem.Core</RootNamespace>
+    <LangVersion>7.3</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Security" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="new_database.sql" LogicalName="ChurchManagementSystem.Core.new_database.sql" />
+    <EmbeddedResource Include="example_finance.sql" LogicalName="ChurchManagementSystem.Core.example_finance.sql" />
+  </ItemGroup>
+
+</Project>

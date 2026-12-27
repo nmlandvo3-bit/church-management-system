@@ -1,0 +1,18 @@
+DROP INDEX UX_Login_username ON dbo.Login;
+DROP INDEX UX_Category_Name ON dbo.Category;
+ALTER TABLE dbo.IncomeTbl DROP CONSTRAINT PK_IncomeTbl;
+ALTER TABLE dbo.IncomeTbl DROP COLUMN IncomeID;
+ALTER TABLE dbo.ExpenseTbl DROP CONSTRAINT PK_ExpenseTbl;
+ALTER TABLE dbo.ExpenseTbl DROP COLUMN ExpenseID;
+ALTER TABLE dbo.NewMembers DROP CONSTRAINT PK_NewMembers;
+ALTER TABLE dbo.NewMembers DROP COLUMN MemberID;
+ALTER TABLE dbo.ChurchStuff DROP CONSTRAINT PK_ChurchStuff;
+ALTER TABLE dbo.ChurchStuff DROP COLUMN StaffID;
+ALTER TABLE dbo.ChurchTeacher DROP CONSTRAINT PK_ChurchTeacher;
+ALTER TABLE dbo.ChurchTeacher DROP COLUMN TeacherID;
+ALTER TABLE dbo.NewAdmissions DROP CONSTRAINT PK_NewAdmissions;
+ALTER TABLE dbo.NewAdmissions DROP COLUMN AdmissionID;
+ALTER TABLE dbo.PreSchoolTeacher DROP CONSTRAINT PK_PreSchoolTeacher;
+ALTER TABLE dbo.PreSchoolTeacher DROP COLUMN PreSchoolTeacherID;
+ALTER TABLE dbo.AECChurchServices DROP CONSTRAINT PK_AECChurchServices;
+ALTER TABLE dbo.AECChurchServices DROP COLUMN ServiceID;
